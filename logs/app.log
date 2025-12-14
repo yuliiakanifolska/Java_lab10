@@ -1,0 +1,27 @@
+2025-12-14 19:11:22 INFO  BookController - Програма запущена (BookController.start)
+2025-12-14 19:12:56 INFO  BookController - Вибір користувача: 1
+2025-12-14 19:13:01 DEBUG BookController - Пошук книг за автором: Михайло Коцюбинський
+2025-12-14 19:13:01 INFO  BookController - Знайдено книг за автором 'Михайло Коцюбинський': 2
+2025-12-14 19:13:47 INFO  BookController - Вибір користувача: 7
+2025-12-14 19:13:53 DEBUG BookStorage - Завантаження книг з файлу no_such_file.dat
+2025-12-14 19:13:53 ERROR BookController - Файл не знайдено: no_such_file.dat
+java.io.FileNotFoundException: no_such_file.dat (Не удается найти указанный файл)
+	at java.base/java.io.FileInputStream.open0(Native Method) ~[?:?]
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:213) ~[?:?]
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:152) ~[?:?]
+	at task2.BookStorage.load(BookStorage.java:34) ~[classes/:?]
+	at task2.BookController.loadBooks(BookController.java:122) [classes/:?]
+	at task2.BookController.start(BookController.java:36) [classes/:?]
+	at task2.Main.main(Main.java:8) [classes/:?]
+2025-12-14 21:13:34 INFO  BookController - Програма запущена (BookController.start)
+2025-12-14 21:13:55 INFO  BookController - Програма запущена (BookController.start)
+2025-12-14 21:17:52 INFO  BookController - Програма запущена (BookController.start)
+2025-12-14 21:24:29 INFO  BookController - Програма запущена (BookController.start)
+2025-12-14 21:26:00 INFO  BookController - Програма запущена (BookController.start)
+2025-12-14 21:26:34 INFO  BookController - Програма запущена (BookController.start)
+2025-12-14 21:27:31 INFO  BookController - Програма запущена (BookController.start)
+2025-12-14 21:29:24 INFO  BookController - Програма запущена (BookController.start)
+2025-12-14 21:29:37 INFO  BookController - Вибір користувача: 8
+2025-12-14 22:00:03 INFO  BookController - Програма запущена (BookController.start)
+2025-12-14 22:00:36 INFO  BookController - Програма запущена (BookController.start)
+2025-12-14 22:01:06 INFO  BookController - Програма запущена (BookController.start)
